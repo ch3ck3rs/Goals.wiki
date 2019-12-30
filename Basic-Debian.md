@@ -19,6 +19,6 @@ Why:
 
 #### Progress ####
 
- [x] Chapter 1
- [ ] Chapter 2
+- [x] Chapter 1 
+- [ ] Chapter 2
 
