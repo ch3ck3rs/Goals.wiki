@@ -22,5 +22,5 @@ Why:
 - [x] Chapter 1 
 - [ ] Chapter 2
 
-- Goals contains the code / repo section
-		- Wiki contains the wiki markdown files	
+
+https://github.com/ch3ck3rs/Goals/wiki/Basic-Debian#how-to-gain-understanding-of-linux
