@@ -17,4 +17,8 @@ Why:
 * Read Deabian Handbook
 * Set up Home Server using Linux
 
+#### Progress ####
+
+ [x] Chapter 1
+ [ ] Chapter 2
 
