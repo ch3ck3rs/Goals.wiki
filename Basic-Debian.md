@@ -22,3 +22,5 @@ Why:
 - [x] Chapter 1 
 - [ ] Chapter 2
 
+- Goals contains the code / repo section
+		- Wiki contains the wiki markdown files	
